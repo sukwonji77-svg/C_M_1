@@ -1826,3 +1826,8 @@ Prompt를 수정한 후에는 동일한 Benchmark Dataset(CM-001A)을 사용하�
 
 ✍️ 원본 대화 파일 이름: [ 대화로그_원본.txt ]
 
+## ⭐ 보너스 과제 1 – 재사용 가능한 LawMate AI Prompt 제작
+
+LawMate AI의 최종 System Prompt를 별도의 **`LawMate_AI_SystemPrompt_v1.md`** 파일로 정리하여 재사용 가능한 형태로 구성하였다.
+
+현재 학습 환경(네이토)에서는 GPTs 또는 Agent를 직접 생성할 수 없어, 플랫폼에 종속되지 않는 Prompt Pack 형태로 설계하였다. 새로운 AI 대화를 시작할 때 해당 Prompt를 그대로 입력하면 동일한 역할과 규칙을 유지하는 LawMate AI를 언제든 재사용할 수 있으며, 향후 ChatGPT GPTs, Claude Projects, Gemini Gems 등 System Prompt를 지원하는 AI 플랫폼에서도 그대로 활용할 수 있도록 작성하였다.
